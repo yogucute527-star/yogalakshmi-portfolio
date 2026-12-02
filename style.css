@@ -224,6 +224,11 @@ section p {
     max-width: 800px;
 }
 
+.experience-customitem {
+    padding: 28px 0;    
+    max-width: 800px;
+}
+
 .experience-item:first-of-type {
     padding-top: 0;
 }
