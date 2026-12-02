@@ -329,7 +329,29 @@ footer p {
 }
 
 /* Responsive layout for mobile */
+
 @media (max-width: 768px) {
+    .about-container {
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .about-image {
+        flex: none;
+        width: 220px;
+    }
+
+    .about-image img {
+        width: 220px;
+        height: 250px;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+}
+
     .about-container {
     display: flex !important;
     flex-direction: row !important;
